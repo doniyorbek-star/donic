@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hiiiii</title>
+  <style>
+    body {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    }
+    .box {
+    width:300px;
+    height:220px;
+    background:rgba(192,214,71,0.8);
+    border-radius:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding-top:30px;
+    }
+  </style>
+</head>
+<body>
+<div class="box">
+  <form onsubmit="return tekshir()">
+    <p id="result"></p>
+    <label>Login</label><br>
+    <input type="text" id="login"><br><br>
+    <label>Parol</label><br>
+    <input type="password" id="parol"><br><br>
+    <center><button type="submit"> Kirish</button></center>
+  </form>
+</div>
+<script>
+  function tekshir(){
+  let adminlogin="doniyorbek0998";
+  let adminparol="12341234d";
+  let userlogin=document.getElementById("login").value;
+  let userpassword=document.getElementById("parol").value;
+  if (adminlogin===userlogin && adminparol===userpassword)
+     {document.getElementById("result").innerText="Xush kelibsiz admin Doniyorbek");}
+  else {
+     document.getElementById("result").innerText="Tizmda bunday login va parol yo'q");}
+  }
+</script>
+</body>
+</html>
